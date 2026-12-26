@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+dataset/raw/*
+!dataset/raw/.gitkeep
+
+# Processed datasets
+dataset/processed/*
+!dataset/processed/.gitkeep
+
+# Models
+models/*
+!models/.gitkeep
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
