@@ -1,0 +1,4 @@
+False Block Cost,Standard XGBoost Cost,Cost-Aware Cost,Cost-Aware Savings,Better Strategy
+25,426.08,780.4,-354.32,Standard XGBoost
+100,726.08,863.38,-137.3,Standard XGBoost
+500,2326.08,1228.37,1097.71,Cost-Aware

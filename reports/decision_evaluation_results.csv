@@ -1,0 +1,6 @@
+False Block Cost,Fraud Approved,Fraud Reviewed,Fraud Blocked,Legitimate Approved,Legitimate Reviewed,Legitimate Blocked,Fraud Flagged (%),Legitimate False Block (%)
+25,22,0,51,42578,34,3,69.86,0.007
+50,22,0,51,42580,33,2,69.86,0.0047
+100,23,1,49,42581,33,1,68.49,0.0023
+250,24,1,48,42591,23,1,67.12,0.0023
+500,24,2,47,42601,13,1,67.12,0.0023

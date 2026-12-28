@@ -1,0 +1,7 @@
+False Block Cost,Strategy,Fraud Blocked,Fraud Reviewed,Fraud Approved,Legitimate Blocked,Legitimate Reviewed,Fraud Flagged (%),False Block Rate (%),Estimated Total Cost
+25,Standard XGBoost,58,0,15,4,0,79.45,0.0094,426.08
+25,Cost-Aware,51,0,22,3,34,69.86,0.007,780.4
+100,Standard XGBoost,58,0,15,4,0,79.45,0.0094,726.08
+100,Cost-Aware,49,1,23,1,33,68.49,0.0023,863.38
+500,Standard XGBoost,58,0,15,4,0,79.45,0.0094,2326.08
+500,Cost-Aware,47,2,24,1,13,67.12,0.0023,1228.37

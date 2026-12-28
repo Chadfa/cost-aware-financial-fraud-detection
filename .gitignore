@@ -30,3 +30,7 @@ models/*
 # IDE
 .vscode/
 .idea/
+
+# Python virtual environments
+.venv/
+.venv-qml/

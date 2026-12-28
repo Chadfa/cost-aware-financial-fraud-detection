@@ -1,0 +1,4 @@
+False Block Cost,Original Cost,Calibrated Cost,Cost Difference,Lower Cost Model
+25,690.38,480.76,-209.62,Controlled Calibrated
+100,719.38,585.06,-134.32,Controlled Calibrated
+500,1250.24,719.25,-530.99,Controlled Calibrated

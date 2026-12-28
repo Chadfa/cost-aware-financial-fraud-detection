@@ -1,0 +1,7 @@
+Model,False Block Cost,Fraud Blocked,Fraud Reviewed,Fraud Approved,Legitimate Blocked,Legitimate Reviewed,Fraud Flagged (%),False Block Rate (%),Estimated Total Cost
+Original XGBoost,25,51,0,22,3,34,69.86,0.007,780.4
+Calibrated XGBoost,25,34,0,39,1,0,46.58,0.0023,471.28
+Original XGBoost,100,49,1,23,1,33,68.49,0.0023,863.38
+Calibrated XGBoost,100,31,0,42,0,1,42.47,0.0,473.38
+Original XGBoost,500,47,2,24,1,13,67.12,0.0023,1228.37
+Calibrated XGBoost,500,4,27,42,0,1,42.47,0.0,1040.31

@@ -1,0 +1,25 @@
+Review Detection Rate,False Block Cost,Model,Fraud Blocked,Fraud Reviewed,Fraud Approved,Legitimate Blocked,Legitimate Reviewed,Fraud Flagged (%),Estimated Total Cost
+0.5,25,Original XGBoost,51,0,22,13,2,69.86,694.4
+0.5,25,Calibrated XGBoost,34,0,39,1,0,46.58,471.28
+0.5,100,Original XGBoost,50,0,23,2,11,68.49,680.4
+0.5,100,Calibrated XGBoost,31,0,42,1,0,42.47,561.38
+0.5,500,Original XGBoost,48,1,24,1,7,67.12,1043.82
+0.5,500,Calibrated XGBoost,12,16,45,0,1,38.36,1050.69
+0.7,25,Original XGBoost,51,0,22,9,19,69.86,772.9
+0.7,25,Calibrated XGBoost,34,0,39,1,0,46.58,471.28
+0.7,100,Original XGBoost,50,0,23,2,21,68.49,800.4
+0.7,100,Calibrated XGBoost,31,0,42,1,0,42.47,561.38
+0.7,500,Original XGBoost,48,1,24,1,9,67.12,1065.85
+0.7,500,Calibrated XGBoost,12,17,44,0,1,39.73,902.28
+0.9,25,Original XGBoost,51,0,22,3,34,69.86,780.4
+0.9,25,Calibrated XGBoost,34,0,39,1,0,46.58,471.28
+0.9,100,Original XGBoost,49,1,23,1,33,68.49,863.38
+0.9,100,Calibrated XGBoost,31,0,42,0,1,42.47,473.38
+0.9,500,Original XGBoost,47,2,24,1,13,67.12,1228.37
+0.9,500,Calibrated XGBoost,4,27,42,0,1,42.47,1040.31
+0.99,25,Original XGBoost,51,0,22,3,36,69.86,801.4
+0.99,25,Calibrated XGBoost,34,0,39,0,2,46.58,467.28
+0.99,100,Original XGBoost,48,2,23,0,35,68.49,798.35
+0.99,100,Calibrated XGBoost,29,2,42,0,1,42.47,502.57
+0.99,500,Original XGBoost,46,3,24,0,21,67.12,809.0
+0.99,500,Calibrated XGBoost,0,31,42,0,1,42.47,841.6

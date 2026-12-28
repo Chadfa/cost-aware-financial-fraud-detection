@@ -1,0 +1,13 @@
+Review Detection Rate,False Block Cost,Original Cost,Calibrated Cost,Lower Cost Model
+0.5,25,694.4,471.28,Calibrated XGBoost
+0.5,100,680.4,561.38,Calibrated XGBoost
+0.5,500,1043.82,1050.69,Original XGBoost
+0.7,25,772.9,471.28,Calibrated XGBoost
+0.7,100,800.4,561.38,Calibrated XGBoost
+0.7,500,1065.85,902.28,Calibrated XGBoost
+0.9,25,780.4,471.28,Calibrated XGBoost
+0.9,100,863.38,473.38,Calibrated XGBoost
+0.9,500,1228.37,1040.31,Calibrated XGBoost
+0.99,25,801.4,467.28,Calibrated XGBoost
+0.99,100,798.35,502.57,Calibrated XGBoost
+0.99,500,809.0,841.6,Original XGBoost
