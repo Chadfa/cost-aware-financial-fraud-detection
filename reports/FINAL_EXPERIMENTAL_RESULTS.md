@@ -292,3 +292,54 @@ The final test evaluation was conducted using the fixed 0.5 threshold. The test 
 
 The final test set contains only 72 fraudulent transactions. Therefore, the reported fraud-detection metrics should be interpreted with awareness of the limited number of positive cases. These results are based on the selected dataset and experimental setup and do not establish real-world banking performance or financial savings.
 
+
+## 13. Final Cost-Aware Decision-System Evaluation
+
+### 13.1 Evaluation Setup
+The final cost-aware decision-system evaluation was performed on the final test dataset containing 42,728 transactions: 42,656 legitimate transactions and 72 fraudulent transactions.
+
+The previously trained final XGBoost model was used without retraining. Its predicted fraud probabilities and transaction amounts were passed to the cost-aware decision engine. The standard XGBoost baseline used a fixed probability threshold of 0.5: transactions at or above the threshold were blocked, while the remaining transactions were approved.
+
+The cost-aware system selected APPROVE, REVIEW, or BLOCK by comparing estimated expected costs.
+
+### 13.2 Cost Assumptions
+The following illustrative assumptions were used:
+- Fraud loss fraction: 0.50
+- Review cost: 10 cost units
+- Review fraud detection rate: 90%
+- Review false-decline rate: 2%
+- False-block cost scenarios: 25, 50, 100, 250, and 500 cost units
+
+These values are experimental assumptions and are not measured bank operating costs.
+
+### 13.3 Estimated Cost Comparison
+
+| False-block cost | Standard XGBoost cost | Cost-aware cost | Estimated difference |
+|---:|---:|---:|---:|
+| 25 | 1,919.40 | 1,527.76 | 391.64 |
+| 50 | 2,219.40 | 1,653.26 | 566.14 |
+| 100 | 2,819.40 | 1,887.77 | 931.63 |
+| 250 | 4,619.40 | 2,770.86 | 1,848.54 |
+| 500 | 7,619.40 | 3,315.86 | 4,303.54 |
+
+The cost-aware strategy produced a lower estimated cost than the standard XGBoost threshold strategy in all five tested scenarios under the selected assumptions.
+
+### 13.4 Decision Outcomes and Trade-off
+
+At a false-block cost of 100:
+- Standard XGBoost blocked 57 fraudulent transactions and approved 15.
+- Cost-aware strategy blocked 51 fraudulent transactions, reviewed 2, and approved 19.
+- Standard XGBoost blocked 12 legitimate transactions.
+- Cost-aware strategy blocked 5 legitimate transactions and reviewed 23.
+
+The estimated fraud interception rate was 79.17% for standard XGBoost and 73.33% for the cost-aware strategy. Therefore, the lower estimated cost of the cost-aware strategy comes with a reduction in estimated fraud interception. The result demonstrates a trade-off between estimated operational cost and fraud interception rather than an unconditional improvement in fraud detection.
+
+### 13.5 Limitations
+1. The cost parameters are illustrative assumptions, not values obtained from a financial institution.
+2. Review outcomes are estimated using the assumed 90% fraud detection rate and 2% legitimate false-decline rate.
+3. The estimated costs are experimental cost units, not actual monetary savings.
+4. The final test dataset was already used for the final XGBoost predictive evaluation. This decision-system experiment is downstream analysis on the same test dataset, not a second independent test.
+5. The results depend on the selected cost assumptions and should not be generalized to real banking operations without institution-specific cost data and further validation.
+
+### 13.6 Conclusion
+Under the selected experimental assumptions, the cost-aware decision system achieved lower estimated costs than the standard XGBoost threshold strategy across all five false-block cost scenarios. However, its estimated fraud interception rate was lower. The experiment illustrates how transaction amount, predicted fraud probability, and operational cost assumptions can influence approval, review, and blocking decisions.

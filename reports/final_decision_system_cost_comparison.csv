@@ -1,0 +1,6 @@
+False Block Cost,Standard XGBoost Cost,Cost-Aware Cost,Estimated Cost Difference,Lower Estimated Cost
+25,1919.4,1527.76,391.64,Cost-Aware
+50,2219.4,1653.26,566.14,Cost-Aware
+100,2819.4,1887.77,931.63,Cost-Aware
+250,4619.4,2770.86,1848.54,Cost-Aware
+500,7619.4,3315.86,4303.54,Cost-Aware

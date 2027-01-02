@@ -1,0 +1,11 @@
+False Block Cost,Strategy,Fraud Blocked,Fraud Reviewed,Fraud Approved,Legitimate Blocked,Legitimate Reviewed,Legitimate Approved,Fraud Flagged (%),Estimated Fraud Intercepted (%),Estimated Fraud Escaping,Estimated Legitimate False Declines,Estimated Total Cost,Average Estimated Cost
+25,Standard XGBoost,57,0,15,12,0,42644,79.17,79.17,15.0,12.0,1919.4,0.044921
+25,Cost-Aware,53,2,17,7,23,42626,76.39,76.11,17.2,7.46,1527.76,0.035756
+50,Standard XGBoost,57,0,15,12,0,42644,79.17,79.17,15.0,12.0,2219.4,0.051943
+50,Cost-Aware,53,2,17,6,22,42628,76.39,76.11,17.2,6.44,1653.26,0.038693
+100,Standard XGBoost,57,0,15,12,0,42644,79.17,79.17,15.0,12.0,2819.4,0.065985
+100,Cost-Aware,51,2,19,5,23,42628,73.61,73.33,19.2,5.46,1887.77,0.044181
+250,Standard XGBoost,57,0,15,12,0,42644,79.17,79.17,15.0,12.0,4619.4,0.108112
+250,Cost-Aware,48,2,22,4,21,42631,69.44,69.17,22.2,4.42,2770.86,0.064849
+500,Standard XGBoost,57,0,15,12,0,42644,79.17,79.17,15.0,12.0,7619.4,0.178323
+500,Cost-Aware,48,2,22,3,18,42635,69.44,69.17,22.2,3.36,3315.86,0.077604
