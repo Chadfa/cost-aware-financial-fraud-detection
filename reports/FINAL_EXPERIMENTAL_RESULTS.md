@@ -246,3 +246,49 @@ In the controlled predictive comparison, XGBoost performed better than the imple
 The hybrid model provides an experimental QML comparison, while the cost-aware decision engine demonstrates how configurable financial and review assumptions can influence transaction decisions.
 
 Further work is required to improve QML predictive performance, evaluate calibration under realistic fraud prevalence and validate the decision-cost assumptions using real operational data.
+
+---
+
+## 12. Final Held-Out Test Evaluation
+
+The selected full-feature XGBoost model was evaluated on the independent final test dataset. The model was loaded from `models/final_xgboost.pkl` without retraining or modifying its parameters.
+
+The final test dataset contained 42,728 transactions:
+- Legitimate transactions: 42,656
+- Fraudulent transactions: 72
+- Fraud prevalence: approximately 0.1685%
+
+The classification threshold was fixed at 0.5.
+
+### Final Test Metrics
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 0.999368 |
+| Precision | 0.826087 |
+| Recall | 0.791667 |
+| F1-score | 0.808511 |
+| PR-AUC | 0.790758 |
+| ROC-AUC | 0.972692 |
+
+### Confusion Matrix
+
+| Actual / Predicted | Legitimate | Fraud |
+|---|---:|---:|
+| Legitimate | 42,644 | 12 |
+| Fraud | 15 | 57 |
+
+The model correctly identified 57 of the 72 fraudulent transactions and missed 15. It incorrectly classified 12 legitimate transactions as fraudulent.
+
+### Interpretation
+
+The final test results indicate that the full-feature XGBoost model maintains useful fraud-detection performance on previously unseen data. Its recall was 79.17%, while its PR-AUC was 0.790758.
+
+Compared with validation results, the final test results show a decrease in precision and PR-AUC. This indicates a generalisation gap and highlights the importance of evaluating fraud models on independent data.
+
+The final test evaluation was conducted using the fixed 0.5 threshold. The test results were not used for model or threshold tuning.
+
+### Final Evaluation Limitation
+
+The final test set contains only 72 fraudulent transactions. Therefore, the reported fraud-detection metrics should be interpreted with awareness of the limited number of positive cases. These results are based on the selected dataset and experimental setup and do not establish real-world banking performance or financial savings.
+
